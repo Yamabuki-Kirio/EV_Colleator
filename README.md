@@ -1,5 +1,17 @@
 # EV_Colleator
 
+<p align="center">
+  <img src="assets/brian_28_windows.gif" alt="You have 28 windows of porn playing simultaneously?" width="480">
+</p>
+
+> **Brian:** *"You have 28 windows of porn playing simultaneously?"*  
+> **Chris:** *"Sometimes, I pretend I'm at the security desk at the mall, and everyone at the mall is banging each other."*  
+> —— 《恶搞之家》（*Family Guy*）S17E10 *Hefty Shades of Gray*
+
+**是的，这个项目实现了同时看29个视频，理论更多(**
+
+---
+
 一个轻量化、零前端外部依赖的本地多媒体与可执行程序 Web 画廊工具。适合整理和浏览 **Steam Workshop / Wallpaper Engine** 或任意分目录存放的本地视频与独立可执行应用（EXE），支持 **无限多开视频播放**、**Web Audio 实时空间声道** 与 **大文件高码率流畅传输**。
 
 ---
